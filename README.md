@@ -1,6 +1,4 @@
-<!-- Optional banner: upload your LinkedIn cover as assets/banner.png in this repo, then remove the comment markers on the next line.
-<p align="center"><img src="./assets/banner.png" alt="Raja Sameer, Senior Flutter Developer"></p>
--->
+<p align="center"><img src="./banner.png" alt="Raja Sameer, Senior Flutter Developer"></p>
 
 <h1 align="center">Hi, I'm Raja Sameer 👋</h1>
 <h3 align="center">Senior Flutter Developer · Mobile Team Lead</h3>
